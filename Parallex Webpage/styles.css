@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "inter", sans-serif;
+  overflow-x: hidden;
+}
+.parallex_1 {
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgSVMLJAybwkPi2a8EjrNSjQySErCvnOH1Kg&s");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+}
+.parallex_1 h1 {
+  color: white;
+  background-color: black;
+  text-align: center;
+  padding: 1.2rem;
+  width: fit-content;
+  margin: 0 auto;
+}
+.para {
+  color: white;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+}
+.para p {
+  margin: 0;
+  padding: 2rem 8rem;
+}
+.parallex_2 {
+  background: url("https://media.geeksforgeeks.org/wp-content/uploads/20210402175040/back22.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.parallex_2 h1 {
+  color: black;
+  background-color: white;
+  text-align: center;
+  padding: 1.2rem;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.para_2 {
+  color: white;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+}
+.para_2 p{
+    margin: 0;
+    padding: 2rem 8rem;
+}
