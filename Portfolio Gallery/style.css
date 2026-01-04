@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.title{
+    margin: 0 1rem;
+}
+.title h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background-color: green;
+}
+.container{
+    width: 80%;
+    margin: 2rem auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.all_section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+.column{
+    flex: 33.33%;
+    padding: .8rem;
+    margin: .5rem;
+    border: 1px solid #ccc;
+}
