@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.title {
+  margin: 0 1rem;
+}
+.title h1 {
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  background-color: green;
+}
+.container {
+  width: 80%;
+  margin: 2rem auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* .all_section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+} */
+.row {
+    margin: 0px -18px;
+    padding: 8px;
+}
+.row>.column {
+    padding: 6px;
+}
+.column {
+  flex: 33.33%;
+  padding: 0.8rem;
+  margin: 0.5rem;
+  float: left;
+  width: 20%;
+  position: relative; /* Add position relative */
+  transition: all 0.3s ease; /* Smooth transition */
+}
+p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.column:hover {
+    width: 25%;
+    top: -20px; /* Move up on hover */
+    box-shadow: 0 14px 8px rgba(0, 128, 0, 0.5); /* Add box shadow on hover */
+}
+/* .row:after {
+    content: "";
+    display: table;
+    clear: both;
+} */
